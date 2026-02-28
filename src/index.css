@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=ZCOOL+KuaiLe&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-cute: "ZCOOL KuaiLe", "Nunito", cursive;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #fff0f5;
+  background-image: radial-gradient(#ffd1dc 2px, transparent 2px);
+  background-size: 20px 20px;
+}
